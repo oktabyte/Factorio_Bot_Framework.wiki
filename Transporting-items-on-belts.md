@@ -23,7 +23,7 @@
 <= 22.5 ips : 1 Red Belt / 1 Blue Lane / 3 Yellow Lanes  
 <= 30 ips : 1 Red Belt / 2 Yellow Belts  
 <= 45 ips : 1 Blue Belt / 3 Yellow Belts  
-+ Multiples in case we need more than 45 ips (some different varieties cut to preserve length). This will determine the minimal belt used. While we need to consider both, different Beltcapacities (modding compatibility, shouldn't be too complex to implement) and, more importantly, the current Stage of the game (technology / tools available), at some point later, for the simple approach, we will ALWAYS use the lowest number (priority 1) and lowest tier (priority 2) of belts possible.
+Plus multiples in case we need more than 45 ips (some different varieties cut to preserve length). This will determine the minimal belt used. While we need to consider both, different Beltcapacities (modding compatibility, shouldn't be too complex to implement) and, more importantly, the current Stage of the game (technology / tools available), at some point later, for the simple approach, we will ALWAYS use the lowest number (priority 1) and lowest tier (priority 2) of belts possible.
 ## Pricing for each item
 Next we need to come up with a way to describe "cheapness" of belts. We will be using a price per distance model, as that can be used by our pathfinding algorithm later, to compute the cheapest / fastest / shortest path.
 [simulation running, please stand by...]
